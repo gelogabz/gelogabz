@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Gelo! 🍃
 <br>
-  <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86AB&center=true&vCenter=true&width=500&lines=Building+things+on+the+web;Climbing+mountains+on+weekends;Fedora+ThinkPad+by+day%2C+Mac+by+night;Probably+debugging+something+right+now" alt="typing svg" /></p>
+  <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=5000&color=2E86AB&center=true&vCenter=true&width=500&lines=Building+things+on+the+web;Climbing+mountains+on+weekends;Fedora+ThinkPad+by+day%2C+Mac+by+night;Probably+debugging+something+right+now" alt="typing svg" /></p>
 </h1>
 
 <p align="center">
