@@ -6,6 +6,32 @@
 </p>
 </h1>
 
+<p align="center"><b>Knowledge systems, enablement, and the web.</b></p>
+
+<p align="center">
+  I make complex products legible and teachable. Eleven years across support,
+  knowledge management, and front-end development, most recently building the
+  reference, briefing, curriculum, and AI content systems behind a
+  cloud-marketplace platform.
+</p>
+
+<p align="center">
+  <a href="https://gelogabz.github.io/gelobaring-intro/"><b>Portfolio →</b></a> &nbsp;·&nbsp;
+  <a href="https://gelogabz.github.io/leavenothing-blog/">Field journal</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gelobaring/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:gabrielgelo93@gmail.com">Email</a>
+</p>
+
+<h2 align="center">WHAT I BUILD</h2>
+
+- **A 507-term marketplace reference.** One data layer, 21 learning paths, 37 guided walkthroughs, and a cross-platform comparison map. No framework, no build step.
+- **A seven-week onboarding curriculum.** 13 modules, 13 quizzes, 146 questions, and a 246-row source map.
+- **AI content operations.** Seven agent specs and a two-gate review model for research-heavy writing, with a human in the loop.
+- **Full-stack Laravel.** A billing workspace and an adoption platform, server-rendered Blade with a test suite on each.
+- **A grounded assistant.** Answers from retrieved pages only, cites every claim, and says when it doesn't know.
+
+The long version, with the code and the trade-offs, is on the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)**.
+
 <h2 align="center">TECH STACK
 <p align="left">
   <br>
@@ -14,27 +40,24 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
   <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white">
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sql&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
   <br>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
   <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white">
+  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=white">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
   <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white">
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white">
+  <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
   <br>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
   <img src="https://img.shields.io/badge/GIMP-8C8073?style=for-the-badge&logo=gimp&logoColor=white">
@@ -72,6 +95,7 @@
   <img src="https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white">
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white">
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge">
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
   <br>
   <img src="https://img.shields.io/badge/AWS%20Marketplace-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&logoSize=auto">
@@ -88,14 +112,16 @@
 </p>
 </h2>
 
-<h2 align="center">STATS & ACHIEVEMENTS
+<h2 align="center">OFF THE CLOCK
 <p align="center">
-    <br>
+  <br>
   <img src="https://img.shields.io/badge/🏔️_100%2B_SUMMITS-FFD700?style=for-the-badge&logoColor=black">
   <img src="https://img.shields.io/badge/🎸_MUSICIAN-FF6B6B?style=for-the-badge">
   <img src="https://img.shields.io/badge/🤖_LOCAL_AI_HOARDER-00D4FF?style=for-the-badge">
 </p>
 </h2>
+
+<p align="center">Weekends go to mountains and a camera. The photographs live in <a href="https://gelogabz.github.io/leavenothing-blog/">LeaveNothing</a>, a field journal for the Philippines.</p>
 
 <p align="center"><i>Currently at basecamp, deploying to prod, or both.</i></p>
 <p align="center">
