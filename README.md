@@ -1,129 +1,165 @@
-<h1 align="center">Hey, I'm Gelo! 🍃
-<br>
-  <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=5000&color=006D5B&center=true&vCenter=true&width=500&lines=Building+things+on+the+web;Climbing+mountains+on+weekends;Fedora+ThinkPad+by+day%2C+Mac+by+night;Probably+debugging+something+right+now" alt="typing svg" /></p>
-  <p align="center" width="100%">
-  <img src="https://api.boot.dev/v1/users/public/1baf56a8-9fc3-4a36-a8e5-55639e6acd69/thumbnail">
+<p align="center">
+  <img src="https://gelogabz.github.io/gelobaring-intro/assets/favicon-512.png" width="76" height="76" alt="The GB monogram">
 </p>
-</h1>
 
-<p align="center"><b>Knowledge systems, enablement, and the web.</b></p>
+<h1 align="center">Hi, I'm Gelo!</h1>
 
 <p align="center">
-  I make complex products legible and teachable. Eleven years across support,
-  knowledge management, and front-end development, most recently building the
-  reference, briefing, curriculum, and AI content systems behind a
-  cloud-marketplace platform.
+  <b>Knowledge systems, enablement, and the front end.</b><br>
+  <sub>Eleven years across support, knowledge management, and the front end, most recently on the systems behind a cloud-marketplace platform.</sub>
 </p>
 
 <p align="center">
-  <a href="https://gelogabz.github.io/gelobaring-intro/"><b>Portfolio →</b></a> &nbsp;·&nbsp;
+  <a href="https://gelogabz.github.io/gelobaring-intro/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://gelogabz.github.io/gelobaring-intro/case-studies.html">Case studies</a> &nbsp;·&nbsp;
   <a href="https://gelogabz.github.io/leavenothing-blog/">Field journal</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gelobaring/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:gabrielgelo93@gmail.com">Email</a>
 </p>
 
-<h2 align="center">WHAT I BUILD</h2>
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/1baf56a8-9fc3-4a36-a8e5-55639e6acd69/thumbnail" width="420" alt="Boot.dev course progress">
+</p>
+
+
+## What I build
+
+I make complex products legible and teachable. Most of the work happens before the writing:
+finding where the truth lives, then building the structure that holds it.
 
 - **A 507-term marketplace reference.** One data layer, 21 learning paths, 37 guided walkthroughs, and a cross-platform comparison map. No framework, no build step.
-- **A seven-week onboarding curriculum.** 13 modules, 13 quizzes, 146 questions, and a 246-row source map.
+- **A seven-week onboarding curriculum.** Thirteen modules with a matching quiz each, 146 questions, and a 246-row source map.
 - **AI content operations.** Seven agent specs and a two-gate review model for research-heavy writing, with a human in the loop.
-- **Full-stack Laravel.** A billing workspace and an adoption platform, server-rendered Blade with a test suite on each.
-- **A grounded assistant.** Answers from retrieved pages only, cites every claim, and says when it doesn't know.
+- **Full-stack Laravel.** A billing workspace and an adoption platform, server-rendered Blade, with a test suite on each.
+- **A grounded assistant.** Answers from retrieved pages only, cites every claim, and says when it does not know.
 
-The long version, with the code and the trade-offs, is on the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)**.
+## How I work
 
-<h2 align="center">TECH STACK
-<p align="left">
-  <br>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sql&logoColor=white">
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white">
-  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-  <img src="https://img.shields.io/badge/GIMP-8C8073?style=for-the-badge&logo=gimp&logoColor=white">
-  <img src="https://img.shields.io/badge/InVision-FF3366?style=for-the-badge&logo=invision&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white">
-  <img src="https://img.shields.io/badge/Pop!__OS-48B9C7?style=for-the-badge&logo=popos&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white">
-  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white">
-  <img src="https://img.shields.io/badge/Intercom-1F2937?style=for-the-badge&logo=intercom&logoColor=white">
-  <img src="https://img.shields.io/badge/Pylon-6E56CF?style=for-the-badge&logo=pylon&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white">
-  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white">
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white">
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white">
-  <img src="https://img.shields.io/badge/Docusaurus-3ECC5F?style=for-the-badge&logo=docusaurus&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white">
-  <img src="https://img.shields.io/badge/GitScrum-2F80ED?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white">
-  <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white">
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
-  <img src="https://img.shields.io/badge/Hex-000000?style=for-the-badge">
-  <br>
-  <img src="https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
-  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/AWS%20Marketplace-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&logoSize=auto">
-  <img src="https://img.shields.io/badge/Microsoft%20Marketplace-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white">
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Marketplace-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
-  <img src="https://img.shields.io/badge/Alibaba%20Marketplace-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white">
-  <img src="https://img.shields.io/badge/Oracle%20Marketplace-F80000?style=for-the-badge&logo=oracle&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Leadership_%26_Team_Collaboration-6C757D?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Technical_Writing_%26_Enablement-6C757D?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Process_Creation-6C757D?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Media_Editing-6C757D?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Photography-6C757D?style=for-the-badge">
+1. **Start with the decision.** Write down what the reader needs to do differently before choosing a format or a tool.
+2. **Ship something reviewable.** Deliver in phases a collaborator can inspect, so progress never waits on one big reveal.
+3. **Record the trade-off.** Every choice gets its rationale and the alternative I rejected.
+4. **Check the source.** If a claim cannot be traced, it does not ship until someone can trace it.
+
+## Selected work
+
+- **[The reference platform](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-reference)**: 507 terms across five cloud marketplaces, with a stated gap wherever a platform has no equivalent.
+- **[Help-center migration](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-helpcenter)**: Salesforce Knowledge to Intercom, every article rewritten, and customer-facing coverage that never went dark.
+- **[How this maps to KM standards](https://gelogabz.github.io/gelobaring-intro/km-standards-alignment.html)**: ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC, and what the work does not yet cover.
+- **[Off the Clock](https://gelogabz.github.io/gelobaring-intro/photography.html)**: nine plates from the field journal.
+
+## Tools I work in
+
+Grouped the way the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)** groups them.
+
+**Knowledge and content** <br>
+<sub>Content governance, editorial review, KCS-aligned practices.</sub>
+
+<p>
+  <img src="https://img.shields.io/badge/Zendesk%20Knowledge%20Base-00493a?style=for-the-badge&logo=zendesk&logoColor=white" alt="Zendesk Knowledge Base">
+  <img src="https://img.shields.io/badge/Salesforce%20Knowledge-00493a?style=for-the-badge" alt="Salesforce Knowledge">
+  <img src="https://img.shields.io/badge/Experience%20Cloud-00493a?style=for-the-badge" alt="Experience Cloud">
+  <img src="https://img.shields.io/badge/Intercom-00493a?style=for-the-badge&logo=intercom&logoColor=white" alt="Intercom">
+  <img src="https://img.shields.io/badge/Pylon-00493a?style=for-the-badge" alt="Pylon">
+  <img src="https://img.shields.io/badge/WordPress-00493a?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress">
+  <img src="https://img.shields.io/badge/Notion-00493a?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
+  <img src="https://img.shields.io/badge/Markdown-00493a?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
 </p>
-</h2>
 
-<h2 align="center">OFF THE CLOCK
-<p align="center">
-  <br>
-  <img src="https://img.shields.io/badge/🏔️_100%2B_SUMMITS-FFD700?style=for-the-badge&logoColor=black">
-  <img src="https://img.shields.io/badge/🎸_MUSICIAN-FF6B6B?style=for-the-badge">
-  <img src="https://img.shields.io/badge/🤖_LOCAL_AI_HOARDER-00D4FF?style=for-the-badge">
+
+**Cloud marketplaces**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS%20Marketplace-00493a?style=for-the-badge" alt="AWS Marketplace">
+  <img src="https://img.shields.io/badge/Azure%20Marketplace-00493a?style=for-the-badge" alt="Azure Marketplace">
+  <img src="https://img.shields.io/badge/Google%20Cloud%20Marketplace-00493a?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Marketplace">
+  <img src="https://img.shields.io/badge/Snowflake%20Marketplace-00493a?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake Marketplace">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%20Marketplace-00493a?style=for-the-badge" alt="Oracle Cloud Marketplace">
+  <img src="https://img.shields.io/badge/Alibaba%20Cloud%20Marketplace-00493a?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud Marketplace">
 </p>
-</h2>
 
-<p align="center">Weekends go to mountains and a camera. The photographs live in <a href="https://gelogabz.github.io/leavenothing-blog/">LeaveNothing</a>, a field journal for the Philippines.</p>
+**AI and automation** <br>
+<sub>Custom GPT, multi-agent workflows, prompt architecture, retrieval-augmented generation (BM25), AI knowledge-bot management and source curation.</sub>
 
-<p align="center"><i>Currently at basecamp, deploying to prod, or both.</i></p>
+<p>
+  <img src="https://img.shields.io/badge/Claude-00493a?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/Gemini-00493a?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/OpenRouter-00493a?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter">
+  <img src="https://img.shields.io/badge/Ollama-00493a?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Hermes%20Agent-00493a?style=for-the-badge&logo=hermes&logoColor=white" alt="Hermes Agent">
+</p>
+
+**Web and design** <br>
+<sub>ES modules, Web Crypto, Canvas.</sub>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML-00493a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-00493a?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-00493a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-00493a?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Bootstrap-00493a?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Tailwind-00493a?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind">
+  <img src="https://img.shields.io/badge/Astro-00493a?style=for-the-badge&logo=astro&logoColor=white" alt="Astro">
+  <img src="https://img.shields.io/badge/React-00493a?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/three.js-00493a?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js">
+  <img src="https://img.shields.io/badge/WebGPU-00493a?style=for-the-badge&logo=webgpu&logoColor=white" alt="WebGPU">
+  <img src="https://img.shields.io/badge/Node.js-00493a?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/jQuery-00493a?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery">
+  <img src="https://img.shields.io/badge/Alpine.js-00493a?style=for-the-badge&logo=alpinedotjs&logoColor=white" alt="Alpine.js">
+  <img src="https://img.shields.io/badge/Python-00493a?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pygame-00493a?style=for-the-badge" alt="Pygame">
+  <img src="https://img.shields.io/badge/PHP-00493a?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-00493a?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/Blade-00493a?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade">
+  <img src="https://img.shields.io/badge/MySQL-00493a?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-00493a?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-00493a?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/OpenStreetMap-00493a?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
+  <img src="https://img.shields.io/badge/GeoJSON-00493a?style=for-the-badge" alt="GeoJSON">
+  <img src="https://img.shields.io/badge/Figma-00493a?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/InVision-00493a?style=for-the-badge" alt="InVision">
+  <img src="https://img.shields.io/badge/Git-00493a?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+
+**Project and data** <br>
+<sub>Scoping and requirements gathering, cross-functional stakeholder management.</sub>
+
+<p>
+  <img src="https://img.shields.io/badge/Jira-00493a?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Confluence-00493a?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence">
+  <img src="https://img.shields.io/badge/GitScrum-00493a?style=for-the-badge" alt="GitScrum">
+  <img src="https://img.shields.io/badge/Trello-00493a?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
+  <img src="https://img.shields.io/badge/Google%20Analytics-00493a?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics">
+  <img src="https://img.shields.io/badge/Looker%20Studio-00493a?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio">
+  <img src="https://img.shields.io/badge/Tableau-00493a?style=for-the-badge" alt="Tableau">
+  <img src="https://img.shields.io/badge/Hex-00493a?style=for-the-badge" alt="Hex">
+</p>
+
+
+**Build and test**
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-00493a?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Vite-00493a?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Composer-00493a?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
+  <img src="https://img.shields.io/badge/PHPUnit-00493a?style=for-the-badge" alt="PHPUnit">
+  <img src="https://img.shields.io/badge/pytest-00493a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
+  <img src="https://img.shields.io/badge/Playwright-00493a?style=for-the-badge" alt="Playwright">
+  <img src="https://img.shields.io/badge/Laravel%20Pint-00493a?style=for-the-badge" alt="Laravel Pint">
+  <img src="https://img.shields.io/badge/dompdf-00493a?style=for-the-badge" alt="dompdf">
+</p>
+
+
+## Off the clock
+
+Weekends go to mountains and a camera. The photographs live in
+**[LeaveNothing](https://gelogabz.github.io/leavenothing-blog/)**, a field journal for the
+Philippines, with the full archive from 2017 onward. Off the desk: music, books, games, and
+the long way to a coastline.
+
+
+---
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7928CA,100:FF0080&height=100&section=footer" width="100%">
+  <sub>Currently at basecamp, deploying to prod, or both. The long version is the <a href="https://gelogabz.github.io/gelobaring-intro/">portfolio</a>.</sub>
 </p>
