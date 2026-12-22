@@ -66,7 +66,8 @@ Grouped the way the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)*
 </p>
 
 
-**Cloud marketplaces**
+**Cloud marketplaces** <br>
+<sub>Listing, pricing, co-sell, and the vocabulary that differs on each platform.</sub>
 
 <p>
   <img src="https://img.shields.io/badge/AWS%20Marketplace-00493a?style=for-the-badge" alt="AWS Marketplace">
@@ -78,7 +79,7 @@ Grouped the way the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)*
 </p>
 
 **AI and automation** <br>
-<sub>Custom GPT, multi-agent workflows, prompt architecture, retrieval-augmented generation (BM25), AI knowledge-bot management and source curation.</sub>
+<sub>Agent specs, review gates, source-grounded drafting, and the multi-agent harness they run in.</sub>
 
 <p>
   <img src="https://img.shields.io/badge/Claude-00493a?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
@@ -89,7 +90,7 @@ Grouped the way the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)*
 </p>
 
 **Web and design** <br>
-<sub>ES modules, Web Crypto, Canvas.</sub>
+<sub>Semantic front ends, browser 3D, Laravel and Python apps, and static data-driven sites.</sub>
 
 <p>
   <img src="https://img.shields.io/badge/HTML-00493a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
@@ -136,7 +137,8 @@ Grouped the way the **[portfolio](https://gelogabz.github.io/gelobaring-intro/)*
 </p>
 
 
-**Build and test**
+**Build and test** <br>
+<sub>How the work ships and stays honest.</sub>
 
 <p>
   <img src="https://img.shields.io/badge/GitHub%20Actions-00493a?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
